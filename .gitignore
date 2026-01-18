@@ -1,0 +1,3 @@
+# Ignore tracking CSV files (use Google Sheet instead)
+tracking/*.csv
+*.csv
